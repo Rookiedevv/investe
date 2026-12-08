@@ -1,29 +1,29 @@
-fetched 2026-12-08 05:16 UTC
-PKO (PKO.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 111.5
-PEO (PEO.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 251.9
-EBP (EBP.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 749.2
-MBK (MBK.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 1599.5
-ING (ING.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 452.4
-MIL (MIL.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 22.3
-ALR (ALR.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 133.75
-BHW (BHW.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 123.6
-BNP (BNP.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 171.6
-PGE (PGE.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 17.14
-TPE (TPE.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 9.332
-ENA (ENA.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 21.68
-PEP (PEP.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 52.5
-CAR (CAR.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 1100.0
-APR (APR.WA): 2535 days, 2016-12-12 .. 2026-12-04, last close 28.65
-WIG (WIG.WA): 1 days, 2019-07-26 .. 2019-07-26, last close 284.0
-WIG20 (WIG20.WA): 1 days, 2026-12-07 .. 2026-12-07, last close 4208.02
+fetched 2026-12-08 20:25 UTC
+PKO (PKO.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 109.48
+PEO (PEO.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 246.7
+EBP (EBP.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 739.2
+MBK (MBK.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 1578.0
+ING (ING.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 448.0
+MIL (MIL.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 22.01
+ALR (ALR.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 132.7
+BHW (BHW.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 122.2
+BNP (BNP.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 172.2
+PGE (PGE.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 16.59
+TPE (TPE.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 8.9
+ENA (ENA.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 20.52
+PEP (PEP.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 51.6
+CAR (CAR.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 1068.0
+APR (APR.WA): 2537 days, 2016-12-12 .. 2026-12-08, last close 27.85
+WIG (WIG.WA): 2 days, 2019-07-26 .. 2026-12-08, last close 156369.9375
+WIG20 (WIG20.WA): 1 days, 2026-12-08 .. 2026-12-08, last close 4138.8501
 FW20: NO DATA (tried [])
 ETFW20L: NO DATA (tried ['ETFW20L.WA'])
-ETFBW20TR (ETFBW20TR.WA): 1981 days, 2019-01-07 .. 2026-12-07, last close 87.32
-SPX (^GSPC): 14355 days, 1970-01-02 .. 2026-12-07, last close 7222.54
-NDQ (^IXIC): 14077 days, 1971-02-05 .. 2026-12-07, last close 23826.0391
-DAX (^GDAXI): 9848 days, 1987-12-30 .. 2026-12-07, last close 25799.3594
-VIX (^VIX): 9304 days, 1990-01-02 .. 2026-12-07, last close 23.26
-BRENT (BZ=F): 4819 days, 2007-07-29 .. 2026-12-08, last close 89.63
-HO (HO=F): 6595 days, 2000-08-31 .. 2026-12-08, last close 3.3533
-EURPLN (EURPLN=X): 6383 days, 2002-03-31 .. 2026-12-08, last close 4.4252
-USDPLN (USDPLN=X): 5972 days, 2003-12-01 .. 2026-12-08, last close 4.0745
+ETFBW20TR (ETFBW20TR.WA): 1982 days, 2019-01-07 .. 2026-12-08, last close 85.95
+SPX (^GSPC): 14356 days, 1970-01-02 .. 2026-12-08, last close 7260.98
+NDQ (^IXIC): 14078 days, 1971-02-05 .. 2026-12-08, last close 24034.7617
+DAX (^GDAXI): 9849 days, 1987-12-30 .. 2026-12-08, last close 25758.9902
+VIX (^VIX): 9305 days, 1990-01-02 .. 2026-12-08, last close 21.44
+BRENT (BZ=F): 4819 days, 2007-07-29 .. 2026-12-08, last close 90.53
+HO (HO=F): 6595 days, 2000-08-31 .. 2026-12-08, last close 3.3928
+EURPLN (EURPLN=X): 6383 days, 2002-03-31 .. 2026-12-08, last close 4.4516
+USDPLN (USDPLN=X): 5972 days, 2003-12-01 .. 2026-12-08, last close 4.0963
