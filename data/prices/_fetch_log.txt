@@ -1,4 +1,4 @@
-fetched 2026-12-25 20:29 UTC
+fetched 2026-12-25 21:25 UTC
 PKO (PKO.WA): 2538 days, 2016-12-27 .. 2026-12-23, last close 104.7
 PEO (PEO.WA): 2538 days, 2016-12-27 .. 2026-12-23, last close 232.4
 EBP (EBP.WA): 2538 days, 2016-12-27 .. 2026-12-23, last close 736.8
