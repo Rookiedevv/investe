@@ -1,4 +1,4 @@
-fetched 2026-12-29 20:24 UTC
+fetched 2026-12-29 22:18 UTC
 PKO (PKO.WA): 2536 days, 2017-01-02 .. 2026-12-29, last close 108.84
 PEO (PEO.WA): 2536 days, 2017-01-02 .. 2026-12-29, last close 244.1
 EBP (EBP.WA): 2536 days, 2017-01-02 .. 2026-12-29, last close 773.4
@@ -19,11 +19,11 @@ WIG20 (WIG20.WA): 1 days, 2026-12-29 .. 2026-12-29, last close 4234.6099
 FW20: NO DATA (tried [])
 ETFW20L: NO DATA (tried ['ETFW20L.WA'])
 ETFBW20TR (ETFBW20TR.WA): 1995 days, 2019-01-07 .. 2026-12-29, last close 88.01
-SPX (^GSPC): 14370 days, 1970-01-02 .. 2026-12-29, last close 7393.04
-NDQ (^IXIC): 14092 days, 1971-02-05 .. 2026-12-29, last close 24926.8984
+SPX (^GSPC): 14370 days, 1970-01-02 .. 2026-12-29, last close 7393.3999
+NDQ (^IXIC): 14092 days, 1971-02-05 .. 2026-12-29, last close 24936.332
 DAX (^GDAXI): 9862 days, 1987-12-30 .. 2026-12-29, last close 26493.6406
-VIX (^VIX): 9319 days, 1990-01-02 .. 2026-12-29, last close 15.59
-BRENT (BZ=F): 4833 days, 2007-07-29 .. 2026-12-29, last close 86.99
-HO (HO=F): 6609 days, 2000-08-31 .. 2026-12-29, last close 3.0915
-EURPLN (EURPLN=X): 6397 days, 2002-03-31 .. 2026-12-29, last close 4.4315
-USDPLN (USDPLN=X): 5986 days, 2003-12-01 .. 2026-12-29, last close 4.1712
+VIX (^VIX): 9319 days, 1990-01-02 .. 2026-12-29, last close 15.55
+BRENT (BZ=F): 4833 days, 2007-07-29 .. 2026-12-29, last close 86.92
+HO (HO=F): 6609 days, 2000-08-31 .. 2026-12-29, last close 3.0918
+EURPLN (EURPLN=X): 6397 days, 2002-03-31 .. 2026-12-29, last close 4.4288
+USDPLN (USDPLN=X): 5986 days, 2003-12-01 .. 2026-12-29, last close 4.1672
